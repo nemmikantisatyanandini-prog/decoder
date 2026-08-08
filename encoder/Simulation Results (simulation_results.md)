@@ -1,0 +1,29 @@
+
+
+# Simulation Output
+
+```text
+Time    Input       Output
+
+0       00000001    000
+10      00000010    001
+20      00000100    010
+30      00001000    011
+40      00010000    100
+50      00100000    101
+60      01000000    110
+70      10000000    111
+```
+
+## Expected Waveform
+
+```
+Input D0 -> Output 000
+Input D1 -> Output 001
+Input D2 -> Output 010
+Input D3 -> Output 011
+Input D4 -> Output 100
+Input D5 -> Output 101
+Input D6 -> Output 110
+Input D7 -> Output 111
+```
