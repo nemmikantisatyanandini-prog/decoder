@@ -87,7 +87,7 @@ vvp decoder
 
 ## Author
 
-Your Name
+N. Satya Nandini
 //=========================================================
 // 2-to-4 Decoder
 // Description: Converts 2-bit input into 4 output lines
